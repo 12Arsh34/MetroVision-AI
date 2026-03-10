@@ -1,8 +1,8 @@
 # Smart Metro Crowd Monitoring
 
-Smart Metro Crowd Monitoring is a computer vision project for detecting, tracking, and forecasting crowd movement inside a metro environment. It combines YOLOv8 person detection, ByteTrack-based tracking, zone-level congestion analysis, heatmap generation, and a live Streamlit dashboard with short-term crowd prediction.
+Smart Metro Crowd Monitoring is a computer vision project for detecting, tracking, visualizing, and forecasting crowd movement inside a metro environment. It combines YOLOv8 person detection, ByteTrack-based tracking, zone-level congestion analysis, heatmap generation, and a live Streamlit dashboard with short-term crowd prediction.
 
-The current system is built to answer two kinds of questions in real time:
+The system is designed to answer two practical questions in real time:
 
 - What is happening right now?
 - What is likely to happen next?
@@ -36,26 +36,26 @@ That makes it useful for crowd supervision, congestion monitoring, and early war
 
 ```text
 metro_yolo/
-├── dashboard/
-│   ├── app.py
-│   ├── dashboard.py
-│   ├── inference.py
-│   ├── stream_service.py
-│   └── ui.py
-├── src/
-│   ├── detect_people.py
-│   ├── predictor.py
-│   ├── runtime_config.py
-│   └── utils.py
-├── tests/
-│   ├── test_inference.py
-│   └── test_stream.py
-├── videos/
-│   └── metro.mp4
-├── yolov8n.pt
-├── yolov8m.pt
-├── yolov8l.pt
-└── requirements.txt
+|-- dashboard/
+|   |-- app.py
+|   |-- dashboard.py
+|   |-- inference.py
+|   |-- stream_service.py
+|   `-- ui.py
+|-- src/
+|   |-- detect_people.py
+|   |-- predictor.py
+|   |-- runtime_config.py
+|   `-- utils.py
+|-- tests/
+|   |-- test_inference.py
+|   `-- test_stream.py
+|-- videos/
+|   `-- metro.mp4
+|-- yolov8n.pt
+|-- yolov8m.pt
+|-- yolov8l.pt
+`-- requirements.txt
 ```
 
 ## How It Works
