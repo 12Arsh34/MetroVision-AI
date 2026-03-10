@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.ultralytics/
+data/
+test_output.txt
+
+dashboard/*.log
+dashboard/*.out.log
+dashboard/*.err.log
+
+videos/
+*.pt
